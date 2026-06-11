@@ -1,0 +1,230 @@
+2026-06-04 21:10:50 - INFO - Using device: cpu
+2026-06-04 21:10:50 - INFO - The global random seed has been set to: 42
+2026-06-04 21:10:50 - INFO - --- Current pre-trained configuration ---
+2026-06-04 21:10:50 - INFO - img_size: 128
+2026-06-04 21:10:50 - INFO - encoder_blocks: 3
+2026-06-04 21:10:50 - INFO - decoder_blocks: 1
+2026-06-04 21:10:50 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image
+2026-06-04 21:10:50 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-04 21:10:50 - INFO - weight_path: ./weights/128_152
+2026-06-04 21:10:50 - INFO - sep_model: False
+2026-06-04 21:10:50 - INFO - gpu_ids: 0, 1
+2026-06-04 21:10:50 - INFO - seed: 42
+2026-06-04 21:10:50 - INFO - encoder_channels: 64
+2026-06-04 21:10:50 - INFO - decoder_channels: 64
+2026-06-04 21:10:50 - INFO - discriminator_channels: 64
+2026-06-04 21:10:50 - INFO - discriminator_blocks: 3
+2026-06-04 21:10:50 - INFO - watermark_length: 152
+2026-06-04 21:10:50 - INFO - epochs: 100
+2026-06-04 21:10:50 - INFO - batch_size: 32
+2026-06-04 21:10:50 - INFO - lr: 0.00043
+2026-06-04 21:10:50 - INFO - manipulation_mode: common
+2026-06-04 21:10:50 - INFO - manipulation_layers: ["RandomDistortion(['Identity()', 'Resize(0.5)', 'GaussianBlur(2,3)', 'MedBlur(3)', 'JpegTest(50)', 'JpegMask(50)'])"]
+2026-06-04 21:10:50 - INFO - encoder_weight: 1.97
+2026-06-04 21:10:50 - INFO - landmark_loss_weight: 11.5
+2026-06-04 21:10:50 - INFO - id_loss_weight: 14.7
+2026-06-04 21:10:50 - INFO - discriminator_weight: 0.007
+2026-06-04 21:10:50 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-04 21:10:50 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-04 21:10:50 - INFO - ----------------------------
+2026-06-04 21:10:50 - INFO - Initializing encoder and decoder together.
+2026-06-04 21:10:50 - INFO - --- Start general noise pre-training ---
+2026-06-04 21:10:50 - INFO - Start new training from scratch...
+2026-06-04 21:27:26 - INFO - Using device: cpu
+2026-06-04 21:27:26 - INFO - The global random seed has been set to: 42
+2026-06-04 21:27:26 - INFO - --- Current pre-trained configuration ---
+2026-06-04 21:27:26 - INFO - img_size: 128
+2026-06-04 21:27:26 - INFO - encoder_blocks: 3
+2026-06-04 21:27:26 - INFO - decoder_blocks: 1
+2026-06-04 21:27:26 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image
+2026-06-04 21:27:26 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-04 21:27:26 - INFO - weight_path: ./weights/128_152
+2026-06-04 21:27:26 - INFO - sep_model: False
+2026-06-04 21:27:26 - INFO - gpu_ids: 0, 1
+2026-06-04 21:27:26 - INFO - seed: 42
+2026-06-04 21:27:26 - INFO - encoder_channels: 64
+2026-06-04 21:27:26 - INFO - decoder_channels: 64
+2026-06-04 21:27:26 - INFO - discriminator_channels: 64
+2026-06-04 21:27:26 - INFO - discriminator_blocks: 3
+2026-06-04 21:27:26 - INFO - watermark_length: 152
+2026-06-04 21:27:26 - INFO - epochs: 100
+2026-06-04 21:27:26 - INFO - batch_size: 32
+2026-06-04 21:27:26 - INFO - lr: 0.00043
+2026-06-04 21:27:26 - INFO - manipulation_mode: common
+2026-06-04 21:27:26 - INFO - manipulation_layers: ["RandomDistortion(['Identity()', 'Resize(0.5)', 'GaussianBlur(2,3)', 'MedBlur(3)', 'JpegTest(50)', 'JpegMask(50)'])"]
+2026-06-04 21:27:26 - INFO - encoder_weight: 1.97
+2026-06-04 21:27:26 - INFO - landmark_loss_weight: 11.5
+2026-06-04 21:27:26 - INFO - id_loss_weight: 14.7
+2026-06-04 21:27:26 - INFO - discriminator_weight: 0.007
+2026-06-04 21:27:26 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-04 21:27:26 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-04 21:27:26 - INFO - ----------------------------
+2026-06-04 21:27:26 - INFO - Initializing encoder and decoder together.
+2026-06-04 21:27:27 - INFO - --- Start general noise pre-training ---
+2026-06-04 21:27:27 - INFO - Start new training from scratch...
+2026-06-04 21:27:27 - INFO - Training on going ...
+2026-06-04 22:15:08 - INFO - Using device: cpu
+2026-06-04 22:15:08 - INFO - The global random seed has been set to: 42
+2026-06-04 22:15:08 - INFO - --- Current pre-trained configuration ---
+2026-06-04 22:15:08 - INFO - img_size: 128
+2026-06-04 22:15:08 - INFO - encoder_blocks: 3
+2026-06-04 22:15:08 - INFO - decoder_blocks: 1
+2026-06-04 22:15:08 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image
+2026-06-04 22:15:08 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-04 22:15:08 - INFO - weight_path: ./weights/128_152
+2026-06-04 22:15:08 - INFO - sep_model: False
+2026-06-04 22:15:08 - INFO - gpu_ids: 0, 1
+2026-06-04 22:15:08 - INFO - seed: 42
+2026-06-04 22:15:08 - INFO - encoder_channels: 64
+2026-06-04 22:15:08 - INFO - decoder_channels: 64
+2026-06-04 22:15:08 - INFO - discriminator_channels: 64
+2026-06-04 22:15:08 - INFO - discriminator_blocks: 3
+2026-06-04 22:15:08 - INFO - watermark_length: 152
+2026-06-04 22:15:08 - INFO - epochs: 100
+2026-06-04 22:15:08 - INFO - batch_size: 32
+2026-06-04 22:15:08 - INFO - lr: 0.00043
+2026-06-04 22:15:08 - INFO - manipulation_mode: common
+2026-06-04 22:15:08 - INFO - manipulation_layers: ["RandomDistortion(['Identity()', 'Resize(0.5)', 'GaussianBlur(2,3)', 'MedBlur(3)', 'JpegTest(50)', 'JpegMask(50)'])"]
+2026-06-04 22:15:08 - INFO - encoder_weight: 1.97
+2026-06-04 22:15:08 - INFO - landmark_loss_weight: 11.5
+2026-06-04 22:15:08 - INFO - id_loss_weight: 14.7
+2026-06-04 22:15:08 - INFO - discriminator_weight: 0.007
+2026-06-04 22:15:08 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-04 22:15:08 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-04 22:15:08 - INFO - ----------------------------
+2026-06-04 22:15:08 - INFO - Initializing encoder and decoder together.
+2026-06-04 22:15:08 - INFO - --- Start general noise pre-training ---
+2026-06-04 22:15:08 - INFO - Start new training from scratch...
+2026-06-04 22:15:08 - INFO - Training on going ...
+2026-06-08 16:55:22 - INFO - Using device: cpu
+2026-06-08 16:55:22 - INFO - The global random seed has been set to: 42
+2026-06-08 16:55:22 - INFO - --- Current pre-trained configuration ---
+2026-06-08 16:55:22 - INFO - img_size: 128
+2026-06-08 16:55:22 - INFO - encoder_blocks: 3
+2026-06-08 16:55:22 - INFO - decoder_blocks: 1
+2026-06-08 16:55:22 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image
+2026-06-08 16:55:22 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-08 16:55:22 - INFO - weight_path: ./weights/128_152
+2026-06-08 16:55:22 - INFO - sep_model: False
+2026-06-08 16:55:22 - INFO - gpu_ids: 0, 1
+2026-06-08 16:55:22 - INFO - seed: 42
+2026-06-08 16:55:22 - INFO - encoder_channels: 64
+2026-06-08 16:55:22 - INFO - decoder_channels: 64
+2026-06-08 16:55:22 - INFO - discriminator_channels: 64
+2026-06-08 16:55:22 - INFO - discriminator_blocks: 3
+2026-06-08 16:55:22 - INFO - watermark_length: 152
+2026-06-08 16:55:22 - INFO - epochs: 100
+2026-06-08 16:55:22 - INFO - batch_size: 32
+2026-06-08 16:55:22 - INFO - lr: 0.00043
+2026-06-08 16:55:22 - INFO - manipulation_mode: common
+2026-06-08 16:55:22 - INFO - manipulation_layers: ["RandomDistortion(['Identity()', 'Resize(0.5)', 'GaussianBlur(2,3)', 'MedBlur(3)', 'JpegTest(50)', 'JpegMask(50)'])"]
+2026-06-08 16:55:22 - INFO - encoder_weight: 1.97
+2026-06-08 16:55:22 - INFO - landmark_loss_weight: 11.5
+2026-06-08 16:55:22 - INFO - id_loss_weight: 14.7
+2026-06-08 16:55:22 - INFO - discriminator_weight: 0.007
+2026-06-08 16:55:22 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-08 16:55:22 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-08 16:55:22 - INFO - ----------------------------
+2026-06-08 16:55:22 - INFO - Initializing encoder and decoder together.
+2026-06-08 16:55:22 - INFO - --- Start general noise pre-training ---
+2026-06-08 16:55:22 - INFO - Start new training from scratch...
+2026-06-08 16:55:22 - INFO - Training on going ...
+2026-06-08 17:05:34 - INFO - Using device: cpu
+2026-06-08 17:05:34 - INFO - The global random seed has been set to: 42
+2026-06-08 17:05:34 - INFO - --- Current pre-trained configuration ---
+2026-06-08 17:05:34 - INFO - img_size: 128
+2026-06-08 17:05:34 - INFO - encoder_blocks: 3
+2026-06-08 17:05:34 - INFO - decoder_blocks: 1
+2026-06-08 17:05:34 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image
+2026-06-08 17:05:34 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-08 17:05:34 - INFO - weight_path: ./weights/128_152
+2026-06-08 17:05:34 - INFO - sep_model: False
+2026-06-08 17:05:34 - INFO - gpu_ids: 0, 1
+2026-06-08 17:05:34 - INFO - seed: 42
+2026-06-08 17:05:34 - INFO - encoder_channels: 64
+2026-06-08 17:05:34 - INFO - decoder_channels: 64
+2026-06-08 17:05:34 - INFO - discriminator_channels: 64
+2026-06-08 17:05:34 - INFO - discriminator_blocks: 3
+2026-06-08 17:05:34 - INFO - watermark_length: 152
+2026-06-08 17:05:34 - INFO - epochs: 100
+2026-06-08 17:05:34 - INFO - batch_size: 32
+2026-06-08 17:05:34 - INFO - lr: 0.00043
+2026-06-08 17:05:34 - INFO - manipulation_mode: common
+2026-06-08 17:05:34 - INFO - manipulation_layers: ["RandomDistortion(['Identity()', 'Resize(0.5)', 'GaussianBlur(2,3)', 'MedBlur(3)', 'JpegTest(50)', 'JpegMask(50)'])"]
+2026-06-08 17:05:34 - INFO - encoder_weight: 1.97
+2026-06-08 17:05:34 - INFO - landmark_loss_weight: 11.5
+2026-06-08 17:05:34 - INFO - id_loss_weight: 14.7
+2026-06-08 17:05:34 - INFO - discriminator_weight: 0.007
+2026-06-08 17:05:34 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-08 17:05:34 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-08 17:05:34 - INFO - ----------------------------
+2026-06-08 17:05:34 - INFO - Initializing encoder and decoder together.
+2026-06-08 17:05:34 - INFO - --- Start general noise pre-training ---
+2026-06-08 17:05:34 - INFO - Start new training from scratch...
+2026-06-08 17:05:34 - INFO - Training on going ...
+2026-06-08 17:07:55 - INFO - Using device: cpu
+2026-06-08 17:07:55 - INFO - The global random seed has been set to: 42
+2026-06-08 17:07:55 - INFO - --- Current pre-trained configuration ---
+2026-06-08 17:07:55 - INFO - img_size: 128
+2026-06-08 17:07:55 - INFO - encoder_blocks: 3
+2026-06-08 17:07:55 - INFO - decoder_blocks: 1
+2026-06-08 17:07:55 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image/celeba-hq_128
+2026-06-08 17:07:55 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-08 17:07:55 - INFO - weight_path: ./weights/128_152
+2026-06-08 17:07:55 - INFO - sep_model: False
+2026-06-08 17:07:55 - INFO - gpu_ids: 0, 1
+2026-06-08 17:07:55 - INFO - seed: 42
+2026-06-08 17:07:55 - INFO - encoder_channels: 64
+2026-06-08 17:07:55 - INFO - decoder_channels: 64
+2026-06-08 17:07:55 - INFO - discriminator_channels: 64
+2026-06-08 17:07:55 - INFO - discriminator_blocks: 3
+2026-06-08 17:07:55 - INFO - watermark_length: 152
+2026-06-08 17:07:55 - INFO - epochs: 100
+2026-06-08 17:07:55 - INFO - batch_size: 32
+2026-06-08 17:07:55 - INFO - lr: 0.00043
+2026-06-08 17:07:55 - INFO - manipulation_mode: common
+2026-06-08 17:07:55 - INFO - manipulation_layers: ["RandomDistortion(['Identity()', 'Resize(0.5)', 'GaussianBlur(2,3)', 'MedBlur(3)', 'JpegTest(50)', 'JpegMask(50)'])"]
+2026-06-08 17:07:55 - INFO - encoder_weight: 1.97
+2026-06-08 17:07:55 - INFO - landmark_loss_weight: 11.5
+2026-06-08 17:07:55 - INFO - id_loss_weight: 14.7
+2026-06-08 17:07:55 - INFO - discriminator_weight: 0.007
+2026-06-08 17:07:55 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-08 17:07:55 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-08 17:07:55 - INFO - ----------------------------
+2026-06-08 17:07:55 - INFO - Initializing encoder and decoder together.
+2026-06-08 17:07:56 - INFO - --- Start general noise pre-training ---
+2026-06-08 17:07:56 - INFO - Start new training from scratch...
+2026-06-08 17:07:56 - INFO - Training on going ...
+2026-06-08 22:24:33 - INFO - Using device: cpu
+2026-06-08 22:24:33 - INFO - The global random seed has been set to: 42
+2026-06-08 22:24:33 - INFO - --- Current pre-trained configuration ---
+2026-06-08 22:24:33 - INFO - img_size: 128
+2026-06-08 22:24:33 - INFO - encoder_blocks: 3
+2026-06-08 22:24:33 - INFO - decoder_blocks: 1
+2026-06-08 22:24:33 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image/celeba-hq_128
+2026-06-08 22:24:33 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-08 22:24:33 - INFO - weight_path: ./weights/128_152
+2026-06-08 22:24:33 - INFO - sep_model: False
+2026-06-08 22:24:33 - INFO - gpu_ids: 0, 1
+2026-06-08 22:24:33 - INFO - seed: 42
+2026-06-08 22:24:33 - INFO - encoder_channels: 64
+2026-06-08 22:24:33 - INFO - decoder_channels: 64
+2026-06-08 22:24:33 - INFO - discriminator_channels: 64
+2026-06-08 22:24:33 - INFO - discriminator_blocks: 3
+2026-06-08 22:24:33 - INFO - watermark_length: 152
+2026-06-08 22:24:33 - INFO - epochs: 100
+2026-06-08 22:24:33 - INFO - batch_size: 32
+2026-06-08 22:24:33 - INFO - lr: 0.00043
+2026-06-08 22:24:33 - INFO - manipulation_mode: common
+2026-06-08 22:24:33 - INFO - manipulation_layers: ["RandomDistortion(['Identity()', 'Resize(0.5)', 'GaussianBlur(2,3)', 'MedBlur(3)', 'JpegTest(50)', 'JpegMask(50)'])"]
+2026-06-08 22:24:33 - INFO - encoder_weight: 1.97
+2026-06-08 22:24:33 - INFO - landmark_loss_weight: 11.5
+2026-06-08 22:24:33 - INFO - id_loss_weight: 14.7
+2026-06-08 22:24:33 - INFO - discriminator_weight: 0.007
+2026-06-08 22:24:33 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-08 22:24:33 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-08 22:24:33 - INFO - ----------------------------
+2026-06-08 22:24:33 - INFO - Initializing encoder and decoder together.
+2026-06-08 22:24:33 - INFO - --- Start general noise pre-training ---
+2026-06-08 22:24:33 - INFO - Start new training from scratch...
+2026-06-08 22:24:33 - INFO - Training on going ...

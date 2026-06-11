@@ -1,0 +1,32 @@
+2026-06-08 22:23:43 - INFO - Using device: cpu
+2026-06-08 22:23:43 - INFO - The global random seed has been set to: 42
+2026-06-08 22:23:43 - INFO - --- Configuration of current fine-tuning training ---
+2026-06-08 22:23:43 - INFO - img_size: 128
+2026-06-08 22:23:43 - INFO - encoder_blocks: 3
+2026-06-08 22:23:43 - INFO - decoder_blocks: 1
+2026-06-08 22:23:43 - INFO - batch_size: 8
+2026-06-08 22:23:43 - INFO - img_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/image/celeba-hq_128
+2026-06-08 22:23:43 - INFO - wm_path: /Users/cyrus/projects/deepfake/LIDMark-main/dataset/watermark_152
+2026-06-08 22:23:43 - INFO - weight_path: ./weights/128_152
+2026-06-08 22:23:43 - INFO - sep_model: True
+2026-06-08 22:23:43 - INFO - gpu_ids: 0
+2026-06-08 22:23:43 - INFO - seed: 42
+2026-06-08 22:23:43 - INFO - encoder_channels: 64
+2026-06-08 22:23:43 - INFO - decoder_channels: 64
+2026-06-08 22:23:43 - INFO - discriminator_channels: 64
+2026-06-08 22:23:43 - INFO - discriminator_blocks: 3
+2026-06-08 22:23:43 - INFO - watermark_length: 152
+2026-06-08 22:23:43 - INFO - epochs: 100
+2026-06-08 22:23:43 - INFO - epoch: 100
+2026-06-08 22:23:43 - INFO - lr: 0.0004
+2026-06-08 22:23:43 - INFO - manipulation_mode: deepfake
+2026-06-08 22:23:43 - INFO - deepfake_manipulation_layers: [{'simswap': True}, {'uniface': True}, {'cscs': True}, {'stargan_v2': True}]
+2026-06-08 22:23:43 - INFO - encoder_weight: 11.7
+2026-06-08 22:23:43 - INFO - landmark_loss_weight: 4.2
+2026-06-08 22:23:43 - INFO - id_loss_weight: 1.0
+2026-06-08 22:23:43 - INFO - generative_weight: 4.1
+2026-06-08 22:23:43 - INFO - discriminator_weight: 0.02
+2026-06-08 22:23:43 - INFO - validation: {'enable': False, 'save_count': 16}
+2026-06-08 22:23:43 - INFO - resume: {'enable': False, 'epoch': 0}
+2026-06-08 22:23:43 - INFO - ----------------------------
+2026-06-08 22:23:43 - INFO - Initializing encoder and decoder separately.
