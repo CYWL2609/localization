@@ -1,55 +1,4 @@
-<div align="center">
-<h1> [CVPR'26 Highlight] All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark </h1>
-
-<div>
-    <a href='https://junjiang-wu.github.io/' target='_blank'>Junjiang Wu</a><sup>1</sup>&emsp;
-    <a href='https://it.xju.edu.cn/info/1155/3270.htm' target='_blank'>Liejun Wang</a><sup>1, 2</sup>&emsp;
-    <a href='http://www.guozhiqing.cn/' target='_blank'>Zhiqing Guo</a><sup>1, 2</sup>
-</div>
-<div>
-    <sup>1</sup>School of Computer Science and Technology, Xinjiang University, Urumqi, China<br>
-    <sup>2</sup>Xinjiang Multimodal Intelligent Processing and Information Security Engineering Technology Research Center, Urumqi, China
-</div>
-<br>
-<a href="https://arxiv.org/abs/2602.23523"><img src="https://img.shields.io/badge/arXiv-<Paper>-red.svg" alt="Paper"></a>
-<a href="https://junjiang-wu.github.io/projects/lidmark/"><img src="https://img.shields.io/badge/Project Page-<Website>-blue.svg" alt="Project"></a>
-<!-- <a href="CR_LINK"><img src="https://img.shields.io/badge/Camera Ready-<PDF>-green.svg" alt="Camera Ready"></a> -->
-</div>
- 
-## 🔥 News
-* **[2026-02]** Our paper was accepted to the IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026 **(CVPR 2026)**!  🎉
-
-
-## 📆 Release Plan
-- [x] Launch the project page.
-- [x] Release the arXiv paper.
-- [x] Publish dataset preparation instructions.
-- [x] Release the training and inference code.
-- [ ] Release the pre-trained weights.
-
-
-## ✨ Highlights
-* 🧬**Novel Landmark-Identity Watermark (LIDMark):** We propose a 152-D high-capacity watermark, the first to structurally interweave a 136-D tamper-sensitive facial landmark vector with a 16-D robust source identifier into a single, unified payload.
-* 🔀**Task-Aware Factorized-Head Decoder (FHD):** We design a novel decoding architecture that factorizes shared backbone features into specialized regression and classification heads. This enables the concurrent and robust reconstruction of LIDMark's heterogeneous components.
-* 🛡️**Trifunctional Forensics Framework:** We present the first "all-in-one" solution for joint deepfake detection, tampering localization, and source tracing, powered by LIDMark, FHD, and a novel "intrinsic-extrinsic" consistency check.
-
-
-## 📖 Introduction
-This is the official repository for the CVPR 2026 paper *"[All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark](https://arxiv.org/abs/2602.23523)"*.
-
-<div align="center"> 
-  <img width="800" alt="Comparison of proactive forensic paradigms" src="demo_file/image1.png"> 
-</div>
-
-> **Fig. 1: Comparison of proactive deepfake forensic paradigms.** Conventional approaches shown at the top are limited to single tasks or require complex dual-decoder architectures for bifunctional forensics. The proposed "all-in-one" framework illustrated at the bottom employs the trifunctional LIDMark and a novel FHD for joint deepfake detection, source tracing, and tampering localization.
-
-
-## 🧩 Overview
-<div align="center"> 
-  <img width="1000" alt="Overall Architecture" src="demo_file/image2.png"> 
-</div>
-
-> **Fig. 2: Overview of the LIDMark framework.** To imperceptibly embed and robustly recover LIDMark, we propose the end-to-end LIDMark framework, which comprises an encoder, a novel factorized-head decoder, and a discriminator, jointly trained against a stochastic manipulation operator.
+zzz
 
 
 ## 🗂️ Dataset Preparation
@@ -168,35 +117,6 @@ python main.py test --res 256
 > **Fig. 3: Visual assessment of LIDMark robustness and imperceptibility.**
 ---
 
-
-## ✒️ Citation
-
-If you find this repository helpful, please cite our paper:
-```bibtex
-@inproceedings{wu2026all,
-  title={All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark},
-  author={Wu, Junjiang and Wang, Liejun and Guo, Zhiqing},
-  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
-  year={2026}
-}
-```
-
-
-## 👏 Acknowledgements
-
-This project is built upon several excellent open-source repositories and datasets. We would like to express our sincere gratitude to the authors of the following projects for their contributions to the community:
-* **Deepfake Generators:** [SimSwap](https://github.com/neuralchen/SimSwap), [UniFace](https://github.com/xc-csc101/UniFace), [CSCS](https://github.com/ICTMCG/CSCS), [StarGAN-v2](https://github.com/clovaai/stargan-v2), and [InfoSwap](https://github.com/GGGHSL/InfoSwap-master).
-* **Baseline Methods:** [LampMark](https://github.com/wangty1/LampMark), [DiffMark](https://github.com/vpsg-research/DiffMark), [EditGuard](https://github.com/xuanyuzhang21/EditGuard), and [KAD-Net](https://github.com/vpsg-research/KAD-Net), among others.
-* **Face Alignment:** [face-alignment](https://github.com/1adrianb/face-alignment).
-* **Datasets:** [CelebA-HQ](https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html) and [LFW](https://vis-www.cs.umass.edu/lfw/).
-
-
-## 📜 License
-
-This project is licensed under the [Apache 2.0 License](https://github.com/vpsg-research/LIDMark/blob/main/LICENSE).
-
-
----
 
 
 
